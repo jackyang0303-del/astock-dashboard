@@ -1,6 +1,9 @@
 {
-  "generated_at": "2026-12-02T04:56:17.837660",
-  "error": "实时行情获取异常",
+  "generated_at": "2026-12-03T09:24:08",
+  "trade_date": "2026-12-03",
+  "script_version": "v3",
+  "elapsed_seconds": 80,
+  "universe_size": 100,
   "short_term": [],
   "mid_term": [],
   "long_term": []
