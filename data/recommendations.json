@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T14:20:50.968272",
-  "error": "股票列表获取失败",
+  "generated_at": "2026-12-21T17:10:01.387257",
+  "error": "实时行情获取异常",
   "short_term": [],
   "mid_term": [],
   "long_term": []
