@@ -1,9 +1,6 @@
 {
-  "generated_at": "2026-12-29T15:59:05",
-  "trade_date": "2026-12-29",
-  "script_version": "v3",
-  "elapsed_seconds": 163,
-  "universe_size": 100,
+  "generated_at": "2026-12-30T15:34:14.182796",
+  "error": "股票列表获取失败",
   "short_term": [],
   "mid_term": [],
   "long_term": []
